@@ -60,7 +60,6 @@ export function applyTemplateTransformations(rawTemplateContents: string): strin
         });
 
       if (calc && timeDelta && unit) {
-        // eslint-disable-next-line @typescript-eslint/no-deprecated -- false positive: moment's overloaded add() mis-resolves; this is the correct amount-first syntax
         currentDate.add(parseInt(timeDelta, 10), unit);
       }
 
